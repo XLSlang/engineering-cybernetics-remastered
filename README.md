@@ -18,4 +18,4 @@
 4. 如版权方认为本项目内容侵犯了您的权益，请联系我，我将立即删除相关内容。
 
 ## 预览与下载
-前往 [Releases](链接) 页面下载 `dist/index.html`，双击即可在浏览器中离线阅读。
+前往 [Releases](https://github.com/XLSlang/engineering-cybernetics-remastered/releases) 页面下载 `Engineering-Cybernetics-v0.1.html`，双击即可在浏览器中离线阅读。
