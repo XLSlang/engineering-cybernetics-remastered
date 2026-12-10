@@ -52,23 +52,26 @@ import { chapter1 } from './content/chapter1'
 import { chapter2 } from './content/chapter2'
 import { chapter3 } from './content/chapter3'
 import { chapter4 } from './content/chapter4'
+import { chapter5 } from './content/chapter5'
 import { drawFig11 } from './drawings/fig11'
 import { drawFig12 } from './drawings/fig12'
 import { drawFig13 } from './drawings/fig13'
 import { drawFig31 } from './drawings/fig31'
 import { drawFig32 } from './drawings/fig32'
 import { drawFig41 } from './drawings/fig41'
+import { drawFig51 } from './drawings/fig51'
 
 const chapters = [
   { id: 'ch1', label: '第一章', data: chapter1 },
   { id: 'ch2', label: '第二章', data: chapter2 },
   { id: 'ch3', label: '第三章', data: chapter3 },
-  { id: 'ch4', label: '第四章', data: chapter4 }
+  { id: 'ch4', label: '第四章', data: chapter4 },
+  { id: 'ch5', label: '第五章', data: chapter5 }
 ]
 const current = ref(0)
 const chapter = computed(() => chapters[current.value].data)
 
-const drawMap = { fig11: drawFig11, fig12: drawFig12, fig13: drawFig13, fig31: drawFig31, fig32: drawFig32, fig41: drawFig41 }
+const drawMap = { fig11: drawFig11, fig12: drawFig12, fig13: drawFig13, fig31: drawFig31, fig32: drawFig32, fig41: drawFig41, fig51: drawFig51 }
 
 function renderInline(html) {
   return html.replace(/\\\((.+?)\\\)/g, (_, tex) =>
